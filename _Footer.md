@@ -13,5 +13,5 @@ EAPS MIT uses SLURM to run jobs on the cluster. Some basic commands to run/check
 * SQUEUE: `squeue -u username` gives info about your current jobs
 * SINFO or SCONTROL: `sinfo` gives info about nodes and partitions; `scontrol` gives info about the state of jobs, partitions, etc (more detailed than `sinfo`)
 
-
+Never run codes or download data on the eofe cluster directly, always use SLURM jobs!
 To have complete documentation, [click here](https://engaging-web.mit.edu/eofe-wiki/the_cluster_and_slurm/).
