@@ -9,7 +9,7 @@
 ## Run jobs with SLURM
 
 EAPS MIT uses SLURM to run jobs on the cluster. Some basic commands to run/check jobs with SLURM are:
-* SBATCH: `#SBATCH` is a command used in your sbatch file to indicate the resources to create your job (see file example.sbatch)
+* SBATCH: `#SBATCH` is a command used in your sbatch file to indicate the resources to create your job (see file [example.sbatch](https://github.com/beridel/tecto_wiki/blob/main/example.sbatch))
 * SQUEUE: `squeue -u username` gives info about your current jobs
 * SINFO or SCONTROL: `sinfo` gives info about nodes and partitions; `scontrol` gives info about the state of jobs, partitions, etc (more detailed than `sinfo`)
 
