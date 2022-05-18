@@ -1,4 +1,4 @@
-List of folders you can access on the cluster:
+## List of folders you can access on the cluster:
 
 * ~/home/username/      (100GB)  --> use space to store codes, configuration files, scripts, to download Anaconda, etc
 * /pool001/username/    (1TB)    --> use space to store results, figures, catalogs _**to save**_
