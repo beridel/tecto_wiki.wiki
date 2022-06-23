@@ -1,14 +1,17 @@
-## List of folders you can access on the cluster:
+## List of repositories
 
-* HOME:  ~/home/username/      (100GB)  --> use space to store codes, configuration files, scripts, to download Anaconda, etc
-* POOL:  /pool001/username/    (1TB)    --> use space to store results, figures, catalogs _**to save**_
-* NOBACKUP:  /nobackup1/username/  (1TB)    --> use space to load/download (faster connection) data but is _**not saved**_, dynamic folder to "do stuff"
-* WFRANKLAB:  /nfs/wfranklab001/    (230TB?) --> use space to store _**raw data**_ (make copies in your home folder to process the data)
+In the table below, replace `username` by your actual username.
 
+| Nickname | Path | Capacity | Recommended usage |
+|:-|:-|:-|:-|
+| HOME | `/home/username/` | 100 GB | Store codes, configuration files, scripts, install Anaconda, etc. |
+| POOL | `/pool001/username/` | 1TB | Store results, figures, catalogs **to save**. | 
+| NOBACKUP | `/nobackup1/username/` | 1TB | Load/download (with faster connection) data. This partition is **not saved** and should be considered a dynamic folder to "store temporary stuff". |
+| WFRANKLAB | `/nfs/wfranklab001/` | 230TB? (shared) | Store **raw data** (make copies in your home folder to process the data). |
 
 ## Run jobs with SLURM
 
-Never run codes or download data on the eofe cluster directly, always use SLURM jobs!
+Never run codes or download data on the `eofe` cluster directly, always use `slurm` job scheduler!
 
 EAPS MIT uses SLURM to run jobs on the cluster. Some basic commands to run/check jobs with SLURM are:
 * SBATCH: `#SBATCH` is a command used in your sbatch file to indicate the resources to create your job (see file [example.sbatch](https://github.com/beridel/tecto_wiki/blob/main/example.sbatch))
