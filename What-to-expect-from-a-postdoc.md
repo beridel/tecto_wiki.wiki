@@ -16,6 +16,7 @@ Expectations:
 * Gain teaching experience
 * Fully bloom into independent researcher
 * Learn how to apply to jobs (in academia or outside)
+* Travel around to give seminars to get to know different departments and institutions
 
 _!!Depends strongly on previous experience and where you are in your career trajectory and your project!!_
 Schematic 2-year timeline
