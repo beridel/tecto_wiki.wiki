@@ -1,4 +1,4 @@
-Essential e-mail listers:
+Essential e-mail listsrvs:
 * [IRIS mailing list](https://ds.iris.edu/message-center/)
 * [SCEC mailing list](https://www.scec.org/user/register)
 * [UNAVCO mailing list](https://postal.unavco.org/mailman/listinfo/unav_all)
