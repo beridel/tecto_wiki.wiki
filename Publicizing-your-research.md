@@ -1,4 +1,4 @@
-We are not experts, but a basic start is to establish an online presence:
+We are not experts at publicizing your research, but a basic start is to establish an online presence:
 * Have a Google Scholar profile
 * Have a ResearchGate profile
 * Have a GitHub profile
