@@ -1,3 +1,4 @@
+#Tectonophysics group wiki
 Practical Matters
 * [Administrative how-to (under construction)](https://github.com/beridel/tecto_wiki/wiki/Administrative-how-to)
 * [Basic resources available to all group members](https://github.com/beridel/tecto_wiki/wiki/Available-basic-resources)
