@@ -1,19 +1,16 @@
-Common guidance/procedures
-* One-on-one meetings with group members
-* Reference the wiki page that outlines group “culture”
-* Share CV with group
-* Reference letters will only be seen by William
-
-Timeline
-* PhD students: several weeks/months before MIT application deadline
+When prospective group members should apply:
+* PhD students: several weeks/months before MIT application deadline (typically Dec 1)
 * Postdocs: rolling applications
 
-PhD Students
-* Discuss with other students about the MIT PhD process
-* Share research statement, past poster, or manuscript with group
+All prospective PhD students and postdocs will have one-on-one meetings with group members to meet the group, share research interests, learn about what research we are doing, and finally to get a feeling for the group culture.
 
-Postdocs
-* 30-min talk to group (open to others if interested); include slide about how their future research could fit into our group; discussion with group will follow
-* Expectation to contribute to finding some funding and have several ideas to discuss
-* Submit a paper for us to discuss in group meeting
+In addition to one-on-one meetings, PhD students will
+* share their research statement with the group; students are also welcome to share any past poster or manuscript if desired; and
+* chat with current PhD students to learn more about the EAPS PhD process from their peers.
+
+In addition to one-on-one meetings, postdocs will
+* send us a paper for us to discuss in a group meeting; and then
+* present a 30-min talk during a group meeting, discussing past work and future directions;
+* have the expectation to contribute to seeking out funding following discussions on potential research topics with William.
+
 
