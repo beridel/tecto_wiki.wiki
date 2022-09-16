@@ -1,4 +1,5 @@
-* Have a google scholar profile
-* Have a researchgate profile
-* Have a github profile
-* Have a personal website
+We are not experts, but a basic start is to establish an online presence:
+* Have a Google Scholar profile
+* Have a ResearchGate profile
+* Have a GitHub profile
+* Have a personal website -- your personal page on the group website is already a start!
