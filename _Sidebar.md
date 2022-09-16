@@ -1,4 +1,4 @@
-#Tectonophysics group wiki
+Tectonophysics group wiki
 
 Practical Matters
 * [Administrative how-to (under construction)](https://github.com/beridel/tecto_wiki/wiki/Administrative-how-to)
