@@ -1,4 +1,4 @@
-# My menu
+# Tectonophysics group wiki
 * [Home][home]
 * [Technical documentation][techdocs]
 * [User manual][usermanual]
