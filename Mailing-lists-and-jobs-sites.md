@@ -1,9 +1,11 @@
-* IRIS mailing list
-* SCEC mailing list
-* UNAVCO mailing list
+Essential e-mail listers:
+* IRIS mailing list (https://ds.iris.edu/message-center/)
+* SCEC mailing list (https://www.scec.org/user/register)
+* UNAVCO mailing list (https://postal.unavco.org/mailman/listinfo/unav_all)
 
-* AGU jobs
-* Nature careers
+Job listing sites:
+* AGU jobs (https://findajob.agu.org/jobs/)
+* Nature careers (https://www.nature.com/naturecareers)
 * Earthworks (http://www.earthworks-jobs.com/academic.htm)
-* https://euraxess.ec.europa.eu/jobs
-* EGU jobs
+* European Research Commission (https://euraxess.ec.europa.eu/jobs)
+* EGU jobs (https://www.egu.eu/jobs/)
