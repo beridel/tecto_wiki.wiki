@@ -8,7 +8,6 @@ In the table below, replace `username` by your actual username.
 | POOL | `/pool001/username/` | 1TB | Store results, figures, catalogs **to save**. | 
 | NOBACKUP | `/nobackup1/username/` | 1TB | Load/download (with faster connection) data. This partition is **not saved** and should be considered a dynamic folder to "store temporary stuff". |
 | WFRANKLAB | `/nfs/wfranklab001/` | 230TB? (shared) | Store **raw data** (make copies in your home folder to process the data). |
-
 | WFRANK | `/nfs/wfrank001/` | 230TB? (for Louise) | Store **raw data** (make copies in your home folder to process the data). |
 
 ## Run jobs with SLURM
