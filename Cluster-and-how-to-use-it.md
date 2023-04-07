@@ -21,3 +21,5 @@ EAPS MIT uses SLURM to run jobs on the cluster. Some basic commands to run/check
 
 
 To have complete documentation, [click here](https://engaging-web.mit.edu/eofe-wiki/the_cluster_and_slurm/).
+
+For Engaging OnDemand dashboard, [click here](https://engaging-ood.mit.edu/pun/sys/dashboard/).
