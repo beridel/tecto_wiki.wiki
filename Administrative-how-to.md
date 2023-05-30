@@ -2,12 +2,12 @@ Under construction...
 
 ## **How to register for classes**
 
-At MIT, registering for classes is a two-step process. You have to pre-register and register each semester. You have to register for a total of 36 credits each semester. Whether you choose to take classes or not, you will have to register for a total of 36 credits each semester, completing your **_classes credits_** with **_research credits_** to reach 36.
+At MIT, registering for classes is a two-step process. You have to pre-register and register each semester. You have to register for 36 units each fall and spring semester, 24 for the summer semester, and 12 for the winter period (IAP). Whether you choose to take classes or not, you will have to register for units each semester, completing your **_classes credits_** with **_research credits_** to reach 36 units (24 or 12 for summer and winter).
 
-If you fail to register during the registration period, you will still be able to register but will have to pay registration fees (~$80).
+If you fail to register during the registration period, you will still be able to register but must pay registration fees (~$80).
 * Find the Registration Calendar here: https://registrar.mit.edu/calendar.
 * Find the list of classes offered by MIT, Course 12 for EAPS subjects: http://student.mit.edu/catalog/index.cgi.
-You will discuss with William your class selection before registering.
+You'll talk with William about your class choice before registering.
 
 These are the steps to register for classes at MIT:
 1) Be sure to check out the calendar to be on time for pre-registration and registration periods.
