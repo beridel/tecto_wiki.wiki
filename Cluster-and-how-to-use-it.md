@@ -11,9 +11,11 @@ In the table below, replace `username` by your actual username.
 | WFRANKLAB002 | `/nfs/wfranklab002/` | 230TB? (shared) | Store **raw data** (make copies in your home folder to process the data). |
 
 ## List of storage locations
+
 | Partition | Resources | Recommended usage |
-| sched_mit_erl | 25 CPU nodes w/48 cores each | Any general purpose computing that can benefit from a lot of CPU cores |
-| sched_mit_wfrank | 2 GPU nodes w/4 GPUs each | Anything needing GPUs |
+|:-|:-|:-|:-|
+| `sched_mit_erl` | 25 CPU nodes w/48 cores each | Any general purpose computing that can benefit from a lot of CPU cores |
+| `sched_mit_wfrank` | 2 GPU nodes w/4 GPUs each | Anything needing GPUs |
 
 ## Run jobs with SLURM
 
