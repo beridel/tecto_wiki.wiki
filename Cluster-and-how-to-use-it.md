@@ -1,4 +1,4 @@
-## List of repositories
+## List of storage locations
 
 In the table below, replace `username` by your actual username.
 
@@ -9,6 +9,11 @@ In the table below, replace `username` by your actual username.
 | NOBACKUP | `/nobackup1/username/` | 1TB | Load/download (with faster connection) data. This partition is **not saved** and should be considered a dynamic folder to "store temporary stuff". |
 | WFRANKLAB001 | `/nfs/wfranklab001/` | 230TB? (shared) | Store **raw data** (make copies in your home folder to process the data). |
 | WFRANKLAB002 | `/nfs/wfranklab002/` | 230TB? (shared) | Store **raw data** (make copies in your home folder to process the data). |
+
+## List of storage locations
+| Partition | Resources | Recommended usage |
+| sched_mit_erl | 25 CPU nodes w/48 cores each | Any general purpose computing that can benefit from a lot of CPU cores |
+| sched_mit_wfrank | 2 GPU nodes w/4 GPUs each | Anything needing GPUs |
 
 ## Run jobs with SLURM
 
