@@ -12,10 +12,10 @@ In the table below, replace `username` by your actual username.
 
 ## List of storage locations
 
-| Partition | Resources | Recommended usage |
-|:-|:-|:-|
-| `sched_mit_erl` | 25 CPU nodes w/48 cores each | Any general purpose computing that can benefit from a lot of CPU cores |
-| `sched_mit_wfrank` | 2 GPU nodes w/4 GPUs each | Anything needing GPUs |
+| Partition | Resources | Recommended usage | Priority |
+|:-|:-|:-|:-|
+| `sched_mit_erl` | 25 CPU nodes w/48 cores each | Any general purpose computing that can benefit from a lot of CPU cores | EAPS Geophysics |
+| `sched_mit_wfrank` | 2 GPU nodes w/4 GPUs each | Anything needing GPUs | Us |
 
 ## Run jobs with SLURM
 
