@@ -13,7 +13,7 @@ In the table below, replace `username` by your actual username.
 ## List of storage locations
 
 | Partition | Resources | Recommended usage | Time limit | Priority |
-|:-|:-|:-|:-|
+|:-|:-|:-|:-|:-|
 | `sched_mit_erl` | 25 nodes (24 with 40 CPUs, 256GB; 1 with 24 CPUs, 128GB) | Any general purpose computing that can benefit from many CPU cores | ? | EAPS Geophysics |
 | `sched_mit_wfrank` | 2 nodes with 4 GPUs each (1 with 40 CPUs, 191GB; 1 with 24 CPUs, 257GB) | GPUs computing | ? | William's Group |
 | `mit_normal` | 52 nodes (various: 96/192 CPUs, 386–1547GB RAM) | Longer running batch and interactive jobs | 12H | ALL MIT |
