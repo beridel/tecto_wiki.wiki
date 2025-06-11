@@ -14,8 +14,8 @@ In the table below, replace `username` by your actual username.
 
 | Partition | Resources | Recommended usage | Time limit | Priority |
 |:-|:-|:-|:-|:-|
-| `sched_mit_erl` | 25 nodes (24 with 40 CPUs, 256GB; 1 with 24 CPUs, 128GB) | Any general purpose computing that can benefit from many CPU cores | ? | EAPS Geophysics |
-| `sched_mit_wfrank` | 2 nodes with 4 GPUs each (1 with 40 CPUs, 191GB; 1 with 24 CPUs, 257GB) | GPUs computing | ? | William's Group |
+| `sched_mit_erl` | 25 nodes (24 with 40 CPUs, 256GB; 1 with 24 CPUs, 128GB) | Any general purpose computing that can benefit from many CPU cores | 3 days | EAPS Geophysics |
+| `sched_mit_wfrank` | 2 nodes with 4 GPUs each (1 with 40 CPUs, 191GB; 1 with 24 CPUs, 257GB) | GPUs computing | 3 days | William's Group |
 | `mit_normal` | 52 nodes (various: 96/192 CPUs, 386–1547GB RAM) | Longer running batch and interactive jobs | 12H | ALL MIT |
 | `mit_normal_gpu` | 62 nodes with 4 or 8 GPUs per node (various CPUs/memory) | Batch and interactive jobs needing GPUs | 6H | ALL MIT |
 | `mit_quicktest` | 26 nodes (20 with 96 CPUs, 386GB; 6 with 192 CPUs, 1547GB) | Short batch and interactive jobs, meant for testing | 15min | ALL MIT |
